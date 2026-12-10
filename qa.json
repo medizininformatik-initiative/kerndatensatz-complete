@@ -6,8 +6,8 @@
   "status" : "active",
   "package-id" : "de.medizininformatikinitiative.kerndatensatz.complete",
   "ig-ver" : "2027.0.0-ballot.19",
-  "date" : "Wed, 09 Dec, 2026 18:17:28 +0000",
-  "dateISO8601" : "2026-12-09T18:17:28+00:00",
+  "date" : "Thu, 10 Dec, 2026 20:02:13 +0000",
+  "dateISO8601" : "2026-12-10T20:02:13+00:00",
   "errs" : 23,
   "warnings" : 429,
   "hints" : 11,
@@ -15,5 +15,5 @@
   "suppressed-warnings" : 0,
   "version" : "4.0.1",
   "tool" : "5.0.0 (3)",
-  "maxMemory" : 2639787504
+  "maxMemory" : 3323608640
 }
