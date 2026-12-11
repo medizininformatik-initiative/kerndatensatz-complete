@@ -1,11 +1,11 @@
 MIIKerndatensatzComplete : Validation Results
 =========================================
 
-err = 23, warn = 429, info = 11
+err = 23, warn = 431, info = 11
 IG Publisher Version: 2.3.4 Out of date - current version is 3.0.11
-Generated Thu Dec 10 20:05:28 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.complete#2027.0.0-ballot.19 (canonical = https://www.medizininformatik-initiative.de/fhir/core/complete)
+Generated Fri Dec 11 21:17:39 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.complete#2027.0.0-ballot.19 (canonical = https://www.medizininformatik-initiative.de/fhir/core/complete)
  Build Errors : 1 / 13 / 0
- /home/runner/work/kerndatensatz-complete/kerndatensatz-complete/fsh-generated/resources/ImplementationGuide-de.medizininformatikinitiative.kerndatensatz.complete : 3 / 21 / 3
+ /home/runner/work/kerndatensatz-complete/kerndatensatz-complete/fsh-generated/resources/ImplementationGuide-de.medizininformatikinitiative.kerndatensatz.complete : 3 / 23 / 3
  /home/runner/work/kerndatensatz-complete/kerndatensatz-complete/input/resources/CapabilityStatement-mii-cps-kerndatensatz-complete : 19 / 383 / 4
  /home/runner/work/kerndatensatz-complete/kerndatensatz-complete/input/resources/ConceptMap-mii-cm-kds-icu-isik6-canonicals : 0 / 4 / 3
  /home/runner/work/kerndatensatz-complete/kerndatensatz-complete/input/resources/ConceptMap-mii-cm-kds-profile-canonicals-2026-2027 : 0 / 4 / 3
@@ -16,7 +16,7 @@ ERROR: ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.complete
 WARNING: ImplementationGuide.dependency[9].url: The canonical URL for an Implementation Guide must point directly to the implementation guide resource, not to the Implementation Guide as a whole
 WARNING: ImplementationGuide.dependency[17].url: The canonical URL for an Implementation Guide must point directly to the implementation guide resource, not to the Implementation Guide as a whole
 WARNING: ImplementationGuide.dependency[28].url: The canonical URL for an Implementation Guide must point directly to the implementation guide resource, not to the Implementation Guide as a whole
-WARNING: /home/runner/work/kerndatensatz-complete/kerndatensatz-complete/output/de/ballot.html: Illegal HTML: illegal html element: small (Stand: 2026-12-10 20:00 UTC · Zählung über Projekt HDB · automatisch aktualisiert)
+WARNING: /home/runner/work/kerndatensatz-complete/kerndatensatz-complete/output/de/ballot.html: Illegal HTML: illegal html element: small (Stand: 2026-12-11 21:14 UTC · Zählung über Projekt HDB · automatisch aktualisiert)
 WARNING: /home/runner/work/kerndatensatz-complete/kerndatensatz-complete/output/de/entwicklungsstack.html: Illegal HTML: illegal html element: small (Generiert aus dev-stack.dot via Graphviz. Grün = stabile
 Grundlage bzw. Soll-Weg (Registry), gelb = Ballot-Linie 2027, grau = Interimslösung. Graue
 gestrichelte Kanten = Interims-Pfade über den Package-Store, rote Kanten = Rückfluss
@@ -41,6 +41,8 @@ WARNING: ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.comple
 WARNING: ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.complete: ImplementationGuide.dependsOn[18].uri: Canonical URL 'http://fhir.org/packages/de.medizininformatikinitiative.kerndatensatz.lungenfunktion/ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.lungenfunktion' kann nicht aufgelöst werden
 WARNING: ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.complete: ImplementationGuide.dependsOn[29].uri: Canonical URL 'http://fhir.org/packages/de.gematik.isik/ImplementationGuide/de.gematik.isik' kann nicht aufgelöst werden
 WARNING: ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.complete: ImplementationGuide.dependsOn[0]: The canonical URL http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4 doesn't point to an actual ImplementationGuide resource
+WARNING: ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.complete: ImplementationGuide.dependsOn[1]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2026.0.1. This reference is getting old and the more recent version should be considered
+WARNING: ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.complete: ImplementationGuide.dependsOn[2]: The ImplementationGuide uses package de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot released on 2026-09-10, but the most recent appropriate version is 2026.0.0. This reference is getting old and the more recent version should be considered
 WARNING: ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.complete: ImplementationGuide.dependsOn[4]: The canonical URL http://fhir.org/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund/ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.laborbefund doesn't point to an actual ImplementationGuide resource
 WARNING: ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.complete: ImplementationGuide.dependsOn[7]: The canonical URL http://fhir.org/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie/ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.mikrobiologie doesn't point to an actual ImplementationGuide resource
 ERROR: ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.complete: ImplementationGuide.dependsOn[9]: The URL should refer directly to the ImplementationGuide resource (e.g. include '/ImplementationGuide/')
