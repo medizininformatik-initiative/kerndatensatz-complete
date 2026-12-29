@@ -1,15 +1,17 @@
-# de.medizininformatikinitiative.kerndatensatz.complete#2027.0.0-ballot.19: MII Kerndatensatz Complete(de)
+# de.medizininformatikinitiative.kerndatensatz.complete#2027.0.0-rc.1: MII Kerndatensatz Complete(de)
 
 ## Pages
 
 * [](index.md)
-* [Testabdeckung](testabdeckung.md)
-* [Migration von v2026](migration.md)
-* [Ballotierung 2027.0.0](ballot.md)
-* [Versionierung](versionierung.md)
-* [Artefaktübersicht](artifacts.md)
 * [Entwicklungsstack](entwicklungsstack.md)
+* [Migration von v2026](migration.md)
+* [Version 2027](version-2027.md)
+* [Versionierung](versionierung.md)
 * [](validate.md)
+* [Version 2026](version-2026.md)
+* [Testabdeckung](testabdeckung.md)
+* [Artefaktübersicht](artifacts.md)
+* [Ballotierung 2027.0.0](ballot.md)
 
 ## Resources
 

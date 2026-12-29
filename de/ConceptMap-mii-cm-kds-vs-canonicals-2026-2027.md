@@ -1,18 +1,6 @@
-# MII KDS ValueSet-Canonicals 2026 auf 2027 - MII Kerndatensatz Complete v2027.0.0-ballot.19
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII KDS ValueSet-Canonicals 2026 auf 2027**
+# MII KDS ValueSet-Canonicals 2026 auf 2027 - MII Kerndatensatz Complete v2027.0.0-rc.1
 
 ## ConceptMap: MII KDS ValueSet-Canonicals 2026 auf 2027 (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/complete/ConceptMap/mii-cm-kds-vs-canonicals-2026-2027 | *Version*:2027.0.0-ballot.19 |
-| Draft Stand: 2026-12-13 | *Maschinenlesbarer Name*:mii_cm_kds_vs_canonicals_2026_2027 |
-
- 
-Migration der ValueSet-Canonicals von der 2026er KDS-Linie auf die in dieser BOM gepinnte 2027er Ballot-Linie. Automatisch erzeugt aus dem Aehnlichkeits-Matching des MII KDS Version-Differs (Element- bzw. Composition-Fingerprints, Jaccard-Index). Qualitaetsstatus nach MapQual/ISO TS 21564: D12 = automatisiert ohne abgeschlossene menschliche Validierung — Entwurf zur Kuratierung, nicht fuer den produktiven Einsatz. Zeilen mit equivalence=equivalent sind inhaltsgleiche Umbenennungen (Jaccard 1.0); relatedto-Zeilen tragen den Aehnlichkeits-Score im Kommentar. 
 
 
 
@@ -23,12 +11,12 @@ Migration der ValueSet-Canonicals von der 2026er KDS-Linie auf die in dieser BOM
   "resourceType" : "ConceptMap",
   "id" : "mii-cm-kds-vs-canonicals-2026-2027",
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/complete/ConceptMap/mii-cm-kds-vs-canonicals-2026-2027",
-  "version" : "2027.0.0-ballot.19",
+  "version" : "2027.0.0-rc.1",
   "name" : "mii_cm_kds_vs_canonicals_2026_2027",
   "title" : "MII KDS ValueSet-Canonicals 2026 auf 2027",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-13T19:23:37+00:00",
+  "date" : "2026-12-29T12:02:18+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

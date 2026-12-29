@@ -1,7 +1,4 @@
-# Migration von v2026 - MII Kerndatensatz Complete v2027.0.0-ballot.19
-
-* [**Table of Contents**](toc.md)
-* **Migration von v2026**
+# Migration von v2026 - MII Kerndatensatz Complete v2027.0.0-rc.1
 
 ## Migration von v2026
 
@@ -53,7 +50,7 @@ Die Mehrheit der Übergänge ist unkritisch: 79 Profile identisch, 200 nur erwei
 
 #### Breaking-Änderungen im Detail
 
-41 Breaking-Übergänge · Stand: 2026-09-23 · generiert mit `scripts/version-transitions.py` 
+57 Breaking-Übergänge · Stand: 2026-12-29 · generiert mit `scripts/version-transitions.py` 
 
 ### 4. Externe Abhängigkeiten anheben
 

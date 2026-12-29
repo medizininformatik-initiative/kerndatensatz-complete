@@ -1,53 +1,53 @@
 {
-  "date" : "Sun, 13 Dec, 2026 19:23:37 +0000",
+  "date" : "Tue, 29 Dec, 2026 12:02:18 +0000",
   "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
   "files" : [{
     "name" : "/fsh-generated/resources/ImplementationGuide-de.medizininformatikinitiative.kerndatensatz.complete.json",
-    "size" : 13974,
+    "size" : 13981,
     "processes" : [{
       "activity" : "load",
-      "start" : 41,
-      "length" : 9
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 42,
+      "start" : 31,
       "length" : 8
     },
     {
+      "activity" : "checkR4R4B",
+      "start" : 32,
+      "length" : 6
+    },
+    {
       "activity" : "generateNarratives",
-      "start" : 42,
-      "length" : 33
+      "start" : 32,
+      "length" : 40
     },
     {
       "activity" : "validate",
       "start" : 87,
-      "length" : 11913
+      "length" : 9402
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 96,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 99,
+      "start" : 96,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 99,
-      "length" : 183
+      "start" : 96,
+      "length" : 100
     },
     {
       "activity" : "generate2",
-      "start" : 102,
-      "length" : 89
+      "start" : 98,
+      "length" : 48
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 139,
-      "length" : 4
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 160,
-      "length" : 3
+      "start" : 131,
+      "length" : 2
     }]
   },
   {
@@ -55,219 +55,209 @@
     "size" : 488664,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 40,
-      "length" : 38
+      "start" : 31,
+      "length" : 31
     },
     {
       "activity" : "load",
-      "start" : 40,
-      "length" : 86
+      "start" : 31,
+      "length" : 212
     },
     {
       "activity" : "load-configure",
-      "start" : 42,
-      "length" : 5
-    },
-    {
-      "activity" : "loadDepInfo",
-      "start" : 42,
-      "length" : 1
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 42,
-      "length" : 23
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 42,
-      "length" : 1359
-    },
-    {
-      "activity" : "validate",
-      "start" : 44,
-      "length" : 43179
-    },
-    {
-      "activity" : "scanForUsageStats",
-      "start" : 99,
-      "length" : 3
-    },
-    {
-      "activity" : "generate1",
-      "start" : 99,
-      "length" : 709
-    },
-    {
-      "activity" : "generate2",
-      "start" : 102,
-      "length" : 994
-    },
-    {
-      "activity" : "makeDependencies",
-      "start" : 105,
+      "start" : 32,
       "length" : 4
     },
     {
+      "activity" : "checkR4R4B",
+      "start" : 32,
+      "length" : 27
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 32,
+      "length" : 965
+    },
+    {
+      "activity" : "validate",
+      "start" : 34,
+      "length" : 52499
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 96,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 96,
+      "length" : 243
+    },
+    {
+      "activity" : "generate2",
+      "start" : 98,
+      "length" : 387
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 100,
+      "length" : 7
+    },
+    {
       "activity" : "generateValidationPack",
-      "start" : 139,
-      "length" : 33
+      "start" : 131,
+      "length" : 25
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 160,
-      "length" : 11
+      "start" : 155,
+      "length" : 4
     }]
   },
   {
     "name" : "input/resources/ConceptMap-mii-cm-kds-icu-isik6-canonicals.json",
-    "size" : 37329,
+    "size" : 37324,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 40,
+      "start" : 31,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 31,
+      "length" : 12
+    },
+    {
+      "activity" : "load",
+      "start" : 31,
       "length" : 7
     },
     {
       "activity" : "load",
-      "start" : 40,
-      "length" : 20
-    },
-    {
-      "activity" : "load",
-      "start" : 41,
-      "length" : 10
-    },
-    {
-      "activity" : "scan",
-      "start" : 42,
+      "start" : 31,
       "length" : 1
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 42,
-      "length" : 2
+      "start" : 32,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 43,
-      "length" : 197
+      "start" : 33,
+      "length" : 58
     },
     {
       "activity" : "validate",
-      "start" : 44,
-      "length" : 102
+      "start" : 34,
+      "length" : 491
     },
     {
       "activity" : "generate1",
-      "start" : 100,
-      "length" : 91
+      "start" : 97,
+      "length" : 25
     },
     {
       "activity" : "generate2",
-      "start" : 103,
-      "length" : 255
+      "start" : 99,
+      "length" : 138
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 139,
-      "length" : 4
+      "start" : 131,
+      "length" : 2
     }]
   },
   {
     "name" : "input/resources/ConceptMap-mii-cm-kds-profile-canonicals-2026-2027.json",
-    "size" : 98330,
+    "size" : 82314,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 40,
+      "start" : 31,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 31,
+      "length" : 15
+    },
+    {
+      "activity" : "load",
+      "start" : 31,
       "length" : 10
     },
     {
-      "activity" : "load",
-      "start" : 40,
-      "length" : 23
-    },
-    {
-      "activity" : "load",
-      "start" : 41,
-      "length" : 17
-    },
-    {
       "activity" : "checkR4R4B",
-      "start" : 42,
+      "start" : 32,
       "length" : 3
     },
     {
       "activity" : "generateNarratives",
-      "start" : 43,
-      "length" : 283
+      "start" : 33,
+      "length" : 85
     },
     {
       "activity" : "validate",
-      "start" : 44,
-      "length" : 137
+      "start" : 34,
+      "length" : 106
     },
     {
       "activity" : "generate1",
-      "start" : 100,
-      "length" : 222
+      "start" : 97,
+      "length" : 41
     },
     {
       "activity" : "generate2",
-      "start" : 104,
-      "length" : 175
+      "start" : 99,
+      "length" : 149
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 139,
-      "length" : 6
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 160,
-      "length" : 1
+      "start" : 131,
+      "length" : 3
     }]
   },
   {
     "name" : "input/resources/ConceptMap-mii-cm-kds-vs-canonicals-2026-2027.json",
-    "size" : 14738,
+    "size" : 14733,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 40,
-      "length" : 5
+      "start" : 31,
+      "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 40,
-      "length" : 13
-    },
-    {
-      "activity" : "load",
-      "start" : 41,
+      "start" : 31,
       "length" : 7
     },
     {
+      "activity" : "load",
+      "start" : 31,
+      "length" : 5
+    },
+    {
       "activity" : "generateNarratives",
-      "start" : 44,
-      "length" : 43
+      "start" : 34,
+      "length" : 37
     },
     {
       "activity" : "validate",
-      "start" : 44,
-      "length" : 17
+      "start" : 34,
+      "length" : 18
     },
     {
       "activity" : "generate1",
-      "start" : 100,
-      "length" : 51
+      "start" : 97,
+      "length" : 13
     },
     {
       "activity" : "generate2",
-      "start" : 104,
-      "length" : 63
+      "start" : 99,
+      "length" : 35
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 139,
+      "start" : 131,
       "length" : 1
     }]
   },
@@ -275,92 +265,83 @@
     "name" : "/fsh-generated/includes/fsh-link-references.md",
     "size" : 360,
     "processes" : [{
-      "activity" : "scanForUsageStats",
-      "start" : 99,
-      "length" : 1
-    },
-    {
       "activity" : "generate2",
-      "start" : 104,
+      "start" : 99,
       "length" : 1
     }]
   },
   {
     "name" : "/fsh-generated/includes/menu.xml",
-    "size" : 1374
+    "size" : 1718
   },
   {
-    "name" : "/input/pagecontent/testabdeckung.md",
-    "size" : 79037,
+    "name" : "/input/pagecontent/ballot.md",
+    "size" : 14665,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 104,
-      "length" : 5
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/migration.md",
-    "size" : 28846,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 104,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/versionierung.md",
-    "size" : 4634,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 104,
-      "length" : 1
-    },
-    {
-      "activity" : "generateLogicals",
-      "start" : 104,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/index.md",
-    "size" : 24748,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 104,
+      "start" : 99,
       "length" : 2
     }]
   },
   {
-    "name" : "/input/pagecontent/ballot.md",
-    "size" : 14664
-  },
-  {
-    "name" : "/input/pagecontent/entwicklungsstack.md",
-    "size" : 13279,
+    "name" : "/input/pagecontent/testabdeckung.md",
+    "size" : 80055,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 104,
+      "start" : 99,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/versionierung.md",
+    "size" : 4509
+  },
+  {
+    "name" : "/input/pagecontent/version-2027.md",
+    "size" : 21023,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 99,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 4329
+  },
+  {
+    "name" : "/input/pagecontent/version-2026.md",
+    "size" : 7827,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 99,
       "length" : 1
     }]
   },
   {
-    "name" : "/template/config",
-    "size" : 0
+    "name" : "/input/pagecontent/entwicklungsstack.md",
+    "size" : 13300,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 99,
+      "length" : 1
+    }]
   },
   {
-    "name" : "/template/config/_config.yml",
-    "size" : 140
+    "name" : "/input/pagecontent/migration.md",
+    "size" : 33289,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 99,
+      "length" : 3
+    }]
   },
   {
     "name" : "/input/images",
-    "size" : 0
-  },
-  {
-    "name" : "/input/images/migration-2026-2027.svg",
-    "size" : 14358,
+    "size" : 0,
     "processes" : [{
-      "activity" : "generate2",
-      "start" : 104,
+      "activity" : "validate",
+      "start" : 96,
       "length" : 1
     }]
   },
@@ -369,28 +350,11 @@
     "size" : 30329
   },
   {
-    "name" : "/input/images/dep-graph-2027-extern.svg",
-    "size" : 71170,
+    "name" : "/input/images/dep-graph-2027.png",
+    "size" : 322621,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 104,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/images/dep-graph-2027.svg",
-    "size" : 34156
-  },
-  {
-    "name" : "/input/images/dep-graph-2026.png",
-    "size" : 236361
-  },
-  {
-    "name" : "/input/images/dep-graph-2027-extern.png",
-    "size" : 631212,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 104,
+      "start" : 99,
       "length" : 1
     }]
   },
@@ -399,24 +363,44 @@
     "size" : 253622
   },
   {
-    "name" : "/input/images/dep-graph-2027.png",
-    "size" : 276696,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 104,
-      "length" : 1
-    }]
+    "name" : "/input/images/migration-2026-2027.svg",
+    "size" : 14293
+  },
+  {
+    "name" : "/input/images/dep-graph-2027.svg",
+    "size" : 38342
+  },
+  {
+    "name" : "/input/images/dep-graph-2027-extern.svg",
+    "size" : 66997
   },
   {
     "name" : "/input/images/dev-stack.svg",
     "size" : 26019
   },
   {
-    "name" : "/temp/pages/_includes/artifacts.xml",
-    "size" : 5794,
+    "name" : "/input/images/dep-graph-2027-extern.png",
+    "size" : 549776,
     "processes" : [{
-      "activity" : "generateValidationPack",
-      "start" : 139,
+      "activity" : "generate2",
+      "start" : 99,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/dep-graph-2026.png",
+    "size" : 236361
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 99,
       "length" : 1
     }]
   }]

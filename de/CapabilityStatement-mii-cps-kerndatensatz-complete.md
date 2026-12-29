@@ -1,18 +1,6 @@
-# MII CPS Kerndatensatz Complete CapabilityStatement - MII Kerndatensatz Complete v2027.0.0-ballot.19
-
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CPS Kerndatensatz Complete CapabilityStatement**
+# MII CPS Kerndatensatz Complete CapabilityStatement - MII Kerndatensatz Complete v2027.0.0-rc.1
 
 ## CapabilityStatement: MII CPS Kerndatensatz Complete CapabilityStatement 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/complete/CapabilityStatement/mii-cps-kerndatensatz-complete | *Version*:2027.0.0-ballot.19 |
-| Active Stand: 2026-04-07 | *Maschinenlesbarer Name*:MII_CPS_Kerndatensatz_Complete |
-
- 
-Aggregiertes CapabilityStatement des MII Kerndatensatz Complete-Pakets. Beschreibt alle verpflichtenden Interaktionen, Profile und Suchparameter aus allen Modulen des MII Kerndatensatzes, die ein konformes System unterstützen muss. 
 
  [Rohdatei der OpenAPI-/Swagger-Definition](../mii-cps-kerndatensatz-complete.openapi.json) | [Download](../mii-cps-kerndatensatz-complete.openapi.json) 
 
@@ -35,7 +23,7 @@ Aggregiertes CapabilityStatement des MII Kerndatensatz Complete-Pakets. Beschrei
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/complete/CapabilityStatement/mii-cps-kerndatensatz-complete",
-  "version" : "2027.0.0-ballot.19",
+  "version" : "2027.0.0-rc.1",
   "name" : "MII_CPS_Kerndatensatz_Complete",
   "title" : "MII CPS Kerndatensatz Complete CapabilityStatement",
   "status" : "active",

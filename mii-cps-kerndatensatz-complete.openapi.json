@@ -7,7 +7,7 @@
       "name": "Creative Commons Attribution 4.0 International",
       "url": "http://spdx.org/licenses/CC-BY-4.0.html"
     },
-    "version": "2027.0.0-ballot.19",
+    "version": "2027.0.0-rc.1",
     "contact": {
       "name": "Medizininformatik Initiative",
       "url": "https://www.medizininformatik-initiative.de"
@@ -4455,7 +4455,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "ImagingStudy.series.extension.ultrasoundPresent"
+            "description": "ImagingStudy.series.extension.ultrasoundColor"
           },
           {
             "name": "units",
@@ -5588,7 +5588,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "Suchparameter für (MedicationAdministration|MedicationStatement).partOf"
+            "description": "Suchparameter für MedicationAdministration.partOf"
           },
           {
             "name": "patient",
@@ -7038,7 +7038,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Observation.extension[itc]"
+            "description": "SearchParameter for Observation.extension[itc]: search for TNM N and M categories by their isolated tumor cells (ITC) suffix."
           },
           {
             "name": "tnm-n-sn-suffix",
@@ -7046,7 +7046,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Observation.extension[sn-suffix]"
+            "description": "SearchParameter for Observation.extension[sn-suffix]: search for TNM N categories by their sentinel lymph node suffix."
           },
           {
             "name": "tnm-t-cppraefix",
@@ -8179,7 +8179,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Procedure.extension:boost"
+            "description": "SearchParameter for Procedure.extension:boost: search for irradiations by their boost."
           },
           {
             "name": "bestrahlung-einzeldosis",
@@ -8187,7 +8187,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Procedure.extension:einzeldosis"
+            "description": "SearchParameter for Procedure.extension:einzeldosis: search for irradiations by their single dose."
           },
           {
             "name": "bestrahlung-gesamtdosis",
@@ -8195,7 +8195,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Procedure.extension:gesamtdosis"
+            "description": "SearchParameter for Procedure.extension:gesamtdosis: search for irradiations by their total dose."
           },
           {
             "name": "bestrahlung-strahlenart",
@@ -8339,7 +8339,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Procedure.extension[intention]"
+            "description": "SearchParameter for Procedure.extension[intention] of the surgery profile: search for surgical procedures by their intention."
           },
           {
             "name": "ops-seitenlokalisation",
@@ -8442,7 +8442,7 @@
             "schema": {
               "type": "string"
             },
-            "description": "SearchParameter for Procedure.extension[intention]"
+            "description": "SearchParameter for Procedure.extension[intention] of the radiotherapy profile: search for radiotherapies by their intention."
           },
           {
             "name": "strahlentherapie-stellung",

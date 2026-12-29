@@ -1,7 +1,4 @@
-# Testabdeckung - MII Kerndatensatz Complete v2027.0.0-ballot.19
-
-* [**Table of Contents**](toc.md)
-* **Testabdeckung**
+# Testabdeckung - MII Kerndatensatz Complete v2027.0.0-rc.1
 
 ## Testabdeckung
 
@@ -23,32 +20,32 @@ Die absoluten MS-Zahlen je Modul gehören zur Interpretation dazu: Die Module se
 
 | | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| base | 2027.0.0-ballot | 8 | 8 | 485 | 356 | 73.4 % |
-| bildgebung | 2027.0.0-ballot.1 | 12 | 12 | 393 | 336 | 85.5 % |
+| base | 2027.0.0 | 10 | 10 | 582 | 428 | 73.5 % |
+| bildgebung | 2027.0.0 | 12 | 12 | 389 | 355 | 91.3 % |
 | biobank | 2027.0.0-ballot | 11 | 11 | 313 | 288 | 92.0 % |
 | consent | 2027.0.0-ballot | 3 | 3 | 78 | 62 | 79.5 % |
-| dokument | 2027.0.0-ballot.2 | 1 | 1 | 70 | 57 | 81.4 % |
-| icu | 2027.0.0-ballot.3 | 93 | 93 | 3005 | 2199 | 73.2 % |
-| kardiologie | 2027.0.0-ballot | 13 | 13 | 365 | 327 | 89.6 % |
-| laborbefund | 2027.0.0-ballot | 3 | 3 | 154 | 122 | 79.2 % |
-| lungenfunktion | 2027.0.0-ballot.1 | 48 | 39 | 1956 | 1333 | 68.1 % |
-| medikation | 2027.0.0-ballot | 5 | 5 | 441 | 429 | 97.3 % |
-| meta | 2027.0.0-ballot | 1 | 0 | 0 | 0 | – |
-| mikrobiologie | 2027.0.0-ballot2 | 21 | 21 | 1448 | 1078 | 74.4 % |
-| molgen | 2027.0.0-ballot.1 | 16 | 16 | 248 | 180 | 72.6 % |
-| mtb | 2027.0.0-ballot.1 | 50 | 50 | 1522 | 1186 | 77.9 % |
-| onkologie | 2027.0.0-ballot.1 | 76 | 76 | 2038 | 1883 | 92.4 % |
-| patho | 2027.0.0-ballot | 15 | 14 | 479 | 398 | 83.1 % |
-| pros | 2027.0.0-ballot.1 | 23 | 21 | 346 | 287 | 82.9 % |
-| seltene | 2027.0.0-ballot | 23 | 23 | 618 | 568 | 91.9 % |
-| soziodemographie | 2027.0.0-ballot | 15 | 15 | 153 | 144 | 94.1 % |
-| studie | 2027.0.0-ballot | 7 | 7 | 79 | 75 | 94.9 % |
-| symptom | 2027.0.0-ballot | 0 | 0 | 0 | 0 | – |
-| **Gesamt** |   | **444** | **431** | **14191** | **11308** | **79.7 %** |
+| dokument | 2027.0.1 | 1 | 1 | 70 | 58 | 82.9 % |
+| icu | 2027.0.0-ballot.3 | 93 | 93 | 3005 | 2348 | 78.1 % |
+| kardiologie | 2027.0.0 | 19 | 13 | 465 | 325 | 69.9 % |
+| laborbefund | 2027.0.1 | 3 | 3 | 154 | 122 | 79.2 % |
+| lungenfunktion | 2027.0.0 | 47 | 0 | 1616 | 0 | 0.0 % |
+| medikation | 2027.0.0 | 5 | 5 | 449 | 433 | 96.4 % |
+| meta | 2027.0.0 | 1 | 0 | 0 | 0 | – |
+| mikrobiologie | 2027.0.0 | 21 | 21 | 1303 | 1004 | 77.1 % |
+| molgen | 2027.0.2 | 16 | 16 | 248 | 184 | 74.2 % |
+| mtb | 2027.0.0-ballot.1 | 50 | 50 | 1522 | 1187 | 78.0 % |
+| onkologie | 2027.0.0 | 76 | 76 | 2068 | 1855 | 89.7 % |
+| patho | 2027.0.0 | 15 | 14 | 492 | 407 | 82.7 % |
+| pros | 2027.0.0 | 23 | 21 | 422 | 329 | 78.0 % |
+| seltene | 2027.0.0-ballot | 23 | 23 | 618 | 563 | 91.1 % |
+| soziodemographie | 2027.0.0 | 14 | 13 | 171 | 142 | 83.0 % |
+| studie | 2027.0.0 | 7 | 7 | 78 | 73 | 93.6 % |
+| symptom | 2027.0.0 | 2 | 0 | 21 | 0 | 0.0 % |
+| **Gesamt** |   | **452** | **392** | **14064** | **10163** | **72.3 %** |
 
 #### Details je Profil
 
-Stand: 2026-09-23 · Testdaten: [mii-testdata](https://github.com/medizininformatik-initiative/mii-testdata), Branch `main` (1072 Instanzen) — das jüngste publizierte Release ist noch die 2026er Linie · gemessen gegen die BOM-Pins · generiert mit `scripts/testdata-coverage.py` 
+Stand: 2026-12-29 · Testdaten: [mii-testdata v2027.0.0-ballot.rc2](https://github.com/medizininformatik-initiative/mii-testdata/releases/tag/v2027.0.0-ballot.rc2) (1338 Instanzen) · gemessen gegen die BOM-Pins · generiert mit `scripts/testdata-coverage.py` 
 
 Die Detail-Auswertung (unbedeckte Element-IDs je Profil) liefert [`scripts/ms-coverage.py`](https://github.com/medizininformatik-initiative/mii-testdata/blob/main/scripts/ms-coverage.py) im mii-testdata-Repo; die Schichten-Definition steht in [PR #45](https://github.com/medizininformatik-initiative/mii-testdata/pull/45).
 

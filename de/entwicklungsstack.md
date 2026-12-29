@@ -1,7 +1,4 @@
-# Entwicklungsstack - MII Kerndatensatz Complete v2027.0.0-ballot.19
-
-* [**Table of Contents**](toc.md)
-* **Entwicklungsstack**
+# Entwicklungsstack - MII Kerndatensatz Complete v2027.0.0-rc.1
 
 ## Entwicklungsstack
 
@@ -34,7 +31,7 @@ Jedes der 21 Module lebt in einem eigenen Repository der [MII-GitHub-Organisatio
 1. **Release**als Git-Tag nach[CalVer](versionierung.md)(`2027.0.0-ballot.N`), GitHub-Release mit dem Tarball als Asset. Die**formale Publikation**läuft über den IG Publisher:`publication-request.json`beschreibt die Version, der`go-publish`-Workflow baut sie reproduzierbar, validiert, legt die Publikationsstruktur mit`package-list.json`und`package-feed.xml`auf GitHub Pages ab und erzeugt den Patch für die FHIR-IG-Registry — jeder dieser Schritte ist bewusst manuell freizugeben.
 1. **Package-Publikation**: heute noch auf**Simplifier**— der Workflow`publish-simplifier`lädt exakt das Package des go-publish-Laufs hoch, damit Registry und Publikation identisch sind. Demnächst entfällt dieser Schritt:`packages.fhir.org`liest das Package direkt aus dem Feed der IG-Publisher-Publikation.
 
-Welche Version je Modul gerade gilt, zeigt die [Gesamtübersicht](index.md#gesamtübersicht); wie weit die Module untereinander konsistent sind, der [Abhängigkeitsgraph](index.md#abhängigkeitsgraph).
+Welche Version je Modul gerade gilt, zeigt die [Gesamtübersicht](version-2027.md#gesamtübersicht); wie weit die Module untereinander konsistent sind, der [Abhängigkeitsgraph](version-2027.md#abhängigkeitsgraph).
 
 ### 3. Verteilung: Registry und fhir-package-store
 
@@ -74,7 +71,7 @@ Jede Ebene des Stacks hat beide Ausgaben. Die Tabelle zeigt, wo was ankommt:
 | Modulübergreifende Vorgaben | [Meta-IG](https://medizininformatik-initiative.github.io/kerndatensatz-meta/),[Meta-Wiki](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki) | Package`…kerndatensatz.meta`: RuleSets, SearchParameter, Extensions |
 | Darstellung der Guides | [Template-Demo](https://medizininformatik-initiative.github.io/ig-template-mii-kds/), Styleguide | Template-Package`de.medizininformatikinitiative.template` |
 | Ein Modul | Modul-IG auf GitHub Pages (go-publish-Publikation) | Modul-Package auf`packages.fhir.org`(heute über Simplifier, demnächst aus dem Package-Feed der IG-Publikation) |
-| Der gesamte Kerndatensatz | dieser IG:[Gesamtübersicht](index.md#gesamtübersicht), Abhängigkeitsgraph,[Ballot](ballot.md) | `package.json`der BOM, Fat-Package, ImplementationGuide-Ressource |
+| Der gesamte Kerndatensatz | dieser IG:[Gesamtübersicht](version-2027.md#gesamtübersicht), Abhängigkeitsgraph,[Ballot](ballot.md) | `package.json`der BOM, Fat-Package, ImplementationGuide-Ressource |
 | Umstieg 2026 → 2027 | [Migration](migration.md),[Versionierung](versionierung.md) | ConceptMaps (`$translate`), Rename-CSVs der Version-History |
 | Suchanforderungen an Server | Meta-IG,[Artefakte](artifacts.md) | aggregiertes CapabilityStatement + SearchParameter |
 | Testdaten | [Testabdeckung](testabdeckung.md), Testdaten-IG | ndjson/Bundles in den Release-Assets |
