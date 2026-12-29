@@ -1,4 +1,4 @@
-// MII KDS 2027 Ballot — Abhängigkeitsgraph
+// MII KDS 2027 — Abhängigkeitsgraph
 //
 // Quelle:     dep-graph-2027.dot
 // Generiert:  dot -Tpng dep-graph-2027.dot -o input/images/dep-graph-2027.png
@@ -11,8 +11,9 @@
 //
 // Kantenfarben:
 //   grau            = deklarierte Dependency passt zur BOM
-//   rot, gestrichelt = Modul deklariert noch die 2026er Version, während die BOM
-//                      das Ziel auf die 2027er Ballot-Linie pinnt (Issue mii-kds-complete-d3d)
+//   rot, gestrichelt = Modul deklariert eine andere Version des Ziels, als die BOM
+//                      pinnt (hier: Ballot-Module, die noch base/meta 2027.0.0-ballot
+//                      deklarieren, während die BOM die finale Version pinnt)
 
 digraph MII_KDS_2027_Ballot {
     rankdir=TB;
@@ -24,105 +25,104 @@ digraph MII_KDS_2027_Ballot {
     ranksep=0.7;
 
     labelloc="t";
-    label=<<B>MII KDS 2027 Ballot — Abhängigkeitsgraph</B><BR/><FONT POINT-SIZE="10">Pfeil = „hängt ab von" · Nur MII-interne Deps · Stand 2026-09-21<BR/><FONT COLOR="#c0392b">Rot gestrichelt = Modul deklariert noch die 2026er Version des Ziels</FONT></FONT>>;
+    label=<<B>MII KDS 2027.0.0-rc.1 — Abhängigkeitsgraph</B><BR/><FONT POINT-SIZE="10">Pfeil = „hängt ab von" · Nur MII-interne Deps · Stand 2026-12-29<BR/><FONT COLOR="#c0392b">Rot gestrichelt = Modul deklariert eine andere Version des Ziels, als die BOM pinnt · grün = final, gelb = Ballot</FONT></FONT>>;
     fontsize=15;
 
     // Kantenstil für den 2026/2027-Bruch
     // (als Makro-Ersatz: jede betroffene Kante trägt die Attribute explizit)
 
-    // ════════════ Layer 0: Foundation ════════════
-    meta [label=<Meta 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
+    // Knoten und Kanten aus den package.json der gepinnten Tarballs (Stand 2026-12-29).
+    // Kante = deklarierte Dependency; rot gestrichelt mit Beschriftung = das Modul
+    // deklariert eine andere Version des Ziels, als die BOM pinnt.
 
-    // ════════════ Layer 1: Basismodule ════════════
-    base       [label=<Base 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
-    labor      [label=<Laborbefund 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
-    medikation [label=<Medikation 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
-    biobank    [label=<Biobank 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
-    studie     [label=<Studie 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
-    pros       [label=<PROs 2027.0.0-ballot.1<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
+    meta [label=<Meta 2027.0.0<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
 
+    base [label=<Base 2027.0.0<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
     meta -> base;
+
+    labor [label=<Laborbefund 2027.0.1<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
     meta -> labor;
+    base -> labor;
+
+    medikation [label=<Medikation 2027.0.0<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
     meta -> medikation;
-    meta -> biobank;
+
+    biobank [label=<Biobank 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(Ballot)</FONT>>, fillcolor="#fff3cd"];
+    meta -> biobank [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot"];
+
+    studie [label=<Studie 2027.0.0<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
     meta -> studie;
+
+    pros [label=<PROs 2027.0.0<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
     meta -> pros;
 
-    // ════════════ Layer 2: Erweiterungsmodule ════════════
-    icu        [label=<Intensivmedizin 2027.0.0-ballot.3<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
-    base -> icu;
+    icu [label=<Intensivmedizin 2027.0.0-ballot.3<BR/><FONT POINT-SIZE="8">(Ballot)</FONT>>, fillcolor="#fff3cd"];
+    meta -> icu [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot"];
+    base -> icu [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot"];
 
-    molgen     [label=<Molekulargenetik 2027.0.0-ballot.1<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
-    meta    -> molgen;
-    base    -> molgen;
-    biobank -> molgen;
+    molgen [label=<Molekulargenetik 2027.0.2<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
+    meta -> molgen;
+    base -> molgen;
 
-    bildgebung [label=<Bildgebung 2027.0.0-ballot.1<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
-    meta       -> bildgebung;
-    base       -> bildgebung;
+    bildgebung [label=<Bildgebung 2027.0.0<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
+    meta -> bildgebung;
+    base -> bildgebung;
     medikation -> bildgebung;
 
-    dokument   [label=<Dokument 2027.0.0-ballot.2<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
+    dokument [label=<Dokument 2027.0.1<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
     meta -> dokument;
     base -> dokument;
 
-    mikrobio   [label=<Mikrobiologie 2027.0.0-ballot2<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
+    mikrobio [label=<Mikrobiologie 2027.0.0<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
+    meta -> mikrobio;
+    base -> mikrobio;
     labor -> mikrobio;
 
-    // ════════════ Layer 3: Komplexe Module ════════════
-    onko       [label=<Onkologie 2027.0.0-ballot.1<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>,   fillcolor="#fff3cd"];
-    meta       -> onko;
-    base       -> onko;
-    biobank    -> onko;
+    onko [label=<Onkologie 2027.0.0<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
+    meta -> onko;
+    base -> onko;
+    labor -> onko [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="2027.0.0"];
     medikation -> onko;
-    molgen     -> onko;
-    studie     -> onko;
+    molgen -> onko;
 
-    patho      [label=<Pathologie 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
-    meta    -> patho;
-    base    -> patho;
-    biobank -> patho;
+    patho [label=<Pathologie 2027.0.0<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
+    meta -> patho;
+    base -> patho;
 
-    // ════════════ Layer 4 ════════════
-    seltene    [label=<Seltene Erkr. 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
-    meta       -> seltene;
-    base       -> seltene;
-    molgen     -> seltene;
-    medikation -> seltene;
-    studie     -> seltene;
+    seltene [label=<Seltene Erkr. 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(Ballot)</FONT>>, fillcolor="#fff3cd"];
+    meta -> seltene [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot"];
+    base -> seltene [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot"];
+    medikation -> seltene [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot"];
+    studie -> seltene [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot"];
+    molgen -> seltene [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot.1"];
 
-    // ════════════ Layer 5 ════════════
-    mtb        [label=<MTB 2027.0.0-ballot.1<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>,         fillcolor="#fff3cd"];
-    meta       -> mtb;
-    base       -> mtb;
-    biobank    -> mtb;
-    medikation -> mtb;
-    molgen     -> mtb;
-    onko       -> mtb;
-    patho      -> mtb;
-    studie     -> mtb;
+    mtb [label=<MTB 2027.0.0-ballot.1<BR/><FONT POINT-SIZE="8">(Ballot)</FONT>>, fillcolor="#fff3cd"];
+    meta -> mtb [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot"];
+    base -> mtb [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot"];
+    medikation -> mtb [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot"];
+    biobank -> mtb;
+    studie -> mtb [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot"];
+    molgen -> mtb [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot.1"];
+    onko -> mtb [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot.1"];
+    patho -> mtb [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="ballot"];
 
-    // ════════════ Einwilligung (keine MII-internen Deps) ════════════
-    consent    [label=<Consent 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
+    consent [label=<Consent 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(Ballot)</FONT>>, fillcolor="#fff3cd"];
 
-    // ════════════ Neue Ballot-Module ════════════
-    kardiologie [label=<Kardiologie 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
+    kardiologie [label=<Kardiologie 2027.0.0<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
     meta -> kardiologie;
     base -> kardiologie;
 
-    symptom    [label=<Symptome 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
+    symptom [label=<Symptome 2027.0.0<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
     meta -> symptom;
 
-
-    soziodemographie [label=<Soziodemographie 2027.0.0-ballot<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
-
+    soziodemographie [label=<Soziodemographie 2027.0.0<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
     meta -> soziodemographie;
-
     base -> soziodemographie;
 
-    lungenfunktion [label=<Lungenfunktion 2027.0.0-ballot.1<BR/><FONT POINT-SIZE="8">(finaler Ballot)</FONT>>, fillcolor="#fff3cd"];
-    meta       -> lungenfunktion;
-    base       -> lungenfunktion;
+    lungenfunktion [label=<Lungenfunktion 2027.0.0<BR/><FONT POINT-SIZE="8">(final)</FONT>>, fillcolor="#d4edda"];
+    meta -> lungenfunktion;
+    base -> lungenfunktion;
+    labor -> lungenfunktion [color="#c0392b", style=dashed, fontcolor="#c0392b", fontsize=8, label="2027.0.0"];
     medikation -> lungenfunktion;
 
     // ════════════ Ranking ════════════

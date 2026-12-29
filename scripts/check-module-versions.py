@@ -7,7 +7,7 @@ Prueft zwei Dinge:
   1. Konsistenz  -- pinnt jede Quelle im Repo dieselbe Version?
                     package.json, sushi-config.yaml, validation-server/application.yaml,
                     validation-server/load-packages-blaze.sh, validation-server/Dockerfile,
-                    input/pagecontent/index.md
+                    input/pagecontent/version-2027.md (Modultabellen der aktuellen Linie)
   2. Aktualitaet -- gibt es in der Registry eine neuere Version als die gepinnte?
 
 Aufruf:
@@ -43,7 +43,7 @@ EXEMPT = {
     ("hl7.fhir.r4.core", "sushi"):
         "steht in sushi-config.yaml als fhirVersion, nicht als dependency",
     ("hl7.fhir.r4.core", "index"):
-        "in index.md nicht als Modul gelistet",
+        "in version-2027.md nicht als Modul gelistet",
     ("hl7.fhir.r4.core", "blaze"):
         "Blaze bringt die R4-Basis selbst mit",
     ("hl7.fhir.r4.core", "hapi"):
@@ -136,7 +136,7 @@ def read_sources():
         r"^\s+([a-z0-9._-]+)/(\S+?)\s+\\$",
         open(p(ROOT, "validation-server/Dockerfile")).read(), re.M))
 
-    index = open(p(ROOT, "input/pagecontent/index.md")).read()
+    index = open(p(ROOT, "input/pagecontent/version-2027.md")).read()
     return pkg, sushi, hapi, blaze, docker, index
 
 
@@ -193,7 +193,7 @@ def main():
         found = f"`{name}`" in index or f"{name}/" in index
         row["sources"]["index"] = "ok" if found else None
         if not found and (name, "index") not in EXEMPT:
-            row["issues"].append("index.md: nicht erwaehnt")
+            row["issues"].append("version-2027.md: nicht erwaehnt")
 
         vs = available.get(name)
         if vs:

@@ -15,20 +15,20 @@ hapi:
     implementationguides:
       base:
         name: de.medizininformatikinitiative.kerndatensatz.base
-        version: 2027.0.0-ballot
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.base-2027.0.0-ballot.tgz
+        version: 2027.0.0
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.base-2027.0.0.tgz
       meta:
         name: de.medizininformatikinitiative.kerndatensatz.meta
-        version: 2027.0.0-ballot
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.meta-2027.0.0-ballot.tgz
+        version: 2027.0.0
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.meta-2027.0.0.tgz
       medikation:
         name: de.medizininformatikinitiative.kerndatensatz.medikation
-        version: 2027.0.0-ballot
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.medikation-2027.0.0-ballot.tgz
+        version: 2027.0.0
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.medikation-2027.0.0.tgz
       labor:
         name: de.medizininformatikinitiative.kerndatensatz.laborbefund
-        version: 2027.0.0-ballot
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund-2027.0.0-ballot.tgz
+        version: 2027.0.1
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.laborbefund-2027.0.1.tgz
       biobank:
         name: de.medizininformatikinitiative.kerndatensatz.biobank
         version: 2027.0.0-ballot
@@ -39,32 +39,32 @@ hapi:
         packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.icu-2027.0.0-ballot.3.tgz
       mikrobiologie:
         name: de.medizininformatikinitiative.kerndatensatz.mikrobiologie
-        version: 2027.0.0-ballot2
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie-2027.0.0-ballot2.tgz
+        version: 2027.0.0
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.mikrobiologie-2027.0.0.tgz
       molgen:
         name: de.medizininformatikinitiative.kerndatensatz.molgen
-        version: 2027.0.0-ballot.1
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.molgen-2027.0.0-ballot.1.tgz
+        version: 2027.0.2
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.molgen-2027.0.2.tgz
       patho:
         name: de.medizininformatikinitiative.kerndatensatz.patho
-        version: 2027.0.0-ballot
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.patho-2027.0.0-ballot.tgz
+        version: 2027.0.0
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.patho-2027.0.0.tgz
       studie:
         name: de.medizininformatikinitiative.kerndatensatz.studie
-        version: 2027.0.0-ballot
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.studie-2027.0.0-ballot.tgz
+        version: 2027.0.0
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.studie-2027.0.0.tgz
       bildgebung:
         name: de.medizininformatikinitiative.kerndatensatz.bildgebung
-        version: 2027.0.0-ballot.1
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.bildgebung-2027.0.0-ballot.1.tgz
+        version: 2027.0.0
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.bildgebung-2027.0.0.tgz
       dokument:
         name: de.medizininformatikinitiative.kerndatensatz.dokument
-        version: 2027.0.0-ballot.2
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.dokument-2027.0.0-ballot.2.tgz
+        version: 2027.0.1
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.dokument-2027.0.1.tgz
       onkologie:
         name: de.medizininformatikinitiative.kerndatensatz.onkologie
-        version: 2027.0.0-ballot.1
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.onkologie-2027.0.0-ballot.1.tgz
+        version: 2027.0.0
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.onkologie-2027.0.0.tgz
       seltene:
         name: de.medizininformatikinitiative.kerndatensatz.seltene
         version: 2027.0.0-ballot
@@ -75,24 +75,24 @@ hapi:
         packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.mtb-2027.0.0-ballot.1.tgz
       pros:
         name: de.medizininformatikinitiative.kerndatensatz.pros
-        version: 2027.0.0-ballot.1
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.pros-2027.0.0-ballot.1.tgz
+        version: 2027.0.0
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.pros-2027.0.0.tgz
       kardiologie:
         name: de.medizininformatikinitiative.kerndatensatz.kardiologie
-        version: 2027.0.0-ballot
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.kardiologie-2027.0.0-ballot.tgz
+        version: 2027.0.0
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.kardiologie-2027.0.0.tgz
       lungenfunktion:
         name: de.medizininformatikinitiative.kerndatensatz.lungenfunktion
-        version: 2027.0.0-ballot.1
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.lungenfunktion-2027.0.0-ballot.1.tgz
+        version: 2027.0.0
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.lungenfunktion-2027.0.0.tgz
       symptom:
         name: de.medizininformatikinitiative.kerndatensatz.symptom
-        version: 2027.0.0-ballot
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.symptom-2027.0.0-ballot.tgz
+        version: 2027.0.0
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.symptom-2027.0.0.tgz
       soziodemographie:
         name: de.medizininformatikinitiative.kerndatensatz.soziodemographie
-        version: 2027.0.0-ballot
-        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.soziodemographie-2027.0.0-ballot.tgz
+        version: 2027.0.0
+        packageUrl: file:///app/packages/de.medizininformatikinitiative.kerndatensatz.soziodemographie-2027.0.0.tgz
       basisprofil:
         name: de.basisprofil.r4
         version: 1.6.0
@@ -103,12 +103,12 @@ hapi:
       # definierte Version -- bei Uneinigkeit zwischen den Modulen ist das nicht deterministisch.
       terminology:
         name: hl7.terminology.r4
-        version: 7.3.0
-        packageUrl: file:///app/packages/hl7.terminology.r4-7.3.0.tgz
+        version: 7.5.0
+        packageUrl: file:///app/packages/hl7.terminology.r4-7.5.0.tgz
       extensions:
         name: hl7.fhir.uv.extensions.r4
-        version: 5.3.0
-        packageUrl: file:///app/packages/hl7.fhir.uv.extensions.r4-5.3.0.tgz
+        version: 5.4.1
+        packageUrl: file:///app/packages/hl7.fhir.uv.extensions.r4-5.4.1.tgz
       genomics:
         name: hl7.fhir.uv.genomics-reporting
         version: 3.0.0

@@ -2,7 +2,7 @@
   "resourceType": "ConceptMap",
   "id": "mii-cm-kds-vs-canonicals-2026-2027",
   "url": "https://www.medizininformatik-initiative.de/fhir/core/complete/ConceptMap/mii-cm-kds-vs-canonicals-2026-2027",
-  "version": "2027.0.0-ballot.19",
+  "version": "2027.0.0-rc.1",
   "name": "mii_cm_kds_vs_canonicals_2026_2027",
   "title": "MII KDS ValueSet-Canonicals 2026 auf 2027",
   "status": "draft",

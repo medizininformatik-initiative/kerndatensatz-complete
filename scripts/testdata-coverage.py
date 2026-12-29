@@ -132,8 +132,14 @@ def testdata_instances(local_zip=None):
     if local_zip:
         blob, tag = open(local_zip, "rb").read(), os.path.basename(local_zip)
     else:
-        rel = json.loads(fetch(f"https://api.github.com/repos/{TESTDATA_REPO}/releases/latest",
-                               {"Accept": "application/vnd.github+json"}))
+        # Nicht /releases/latest: GitHub fuehrt dort nur Nicht-Prereleases, und die
+        # 2027er Testdaten sind Prereleases -- "latest" zeigte auf v2026.0.0-rc.1.
+        # Stattdessen das zuletzt publizierte Release mit kds-testdata-Asset.
+        rels = json.loads(fetch(f"https://api.github.com/repos/{TESTDATA_REPO}/releases?per_page=30",
+                                {"Accept": "application/vnd.github+json"}))
+        rels = [r for r in rels if not r.get("draft") and r.get("published_at")
+                and any(a["name"].startswith("kds-testdata") for a in r["assets"])]
+        rel = max(rels, key=lambda r: r["published_at"])
         tag = rel["tag_name"]
         # kds-testdata-*.zip ist der vollstaendige fsh-generated-Stand (Patienten-
         # UND Modul-Instanzen); das ndjson-Asset enthaelt nur die Patienten-Bundles.

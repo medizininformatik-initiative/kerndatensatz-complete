@@ -105,6 +105,10 @@ mkdir -p "$PACKAGE_DIR/examples"
 TOTAL_RESOURCES=0
 TOTAL_EXAMPLES=0
 COLLISIONS=0
+RESOLVED=0
+# Merkt je Dateiname, welches Modul in welcher Version sie geliefert hat
+# (eine Datei je Ressource; macOS-bash 3 kennt keine assoziativen Arrays).
+OWNER_DIR=$(mktemp -d)
 
 while IFS= read -r dep; do
   NAME="${dep%@*}"
@@ -134,13 +138,30 @@ while IFS= read -r dep; do
     # kollidieren -- siehe mii-kds-complete Issue zu Dokument/Seltene
     [[ "$BASENAME" == ._* ]] && continue
 
-    # Kollisionen sichtbar machen, statt still zu ueberschreiben
+    # Kollisionen sichtbar machen, statt still zu ueberschreiben.
+    # Regel: eine finale Fassung gewinnt gegen einen Vorabstand (Version mit '-'),
+    # egal in welcher Reihenfolge die Module kommen. Das tritt auf, wenn ein
+    # Artefakt in ein anderes Modul umzieht und das abgebende Modul noch keine
+    # finale Version ohne das Artefakt publiziert hat (base 2027.0.0 uebernimmt
+    # Biobank-Specimen-Core, biobank steht noch auf 2027.0.0-ballot). Alles
+    # andere (final gegen final, Vorab gegen Vorab) bleibt eine echte Kollision.
     if [[ -e "$PACKAGE_DIR/${BASENAME}" ]]; then
-      echo "    ! Kollision: ${BASENAME} wird von ${SHORT} ueberschrieben"
-      COLLISIONS=$((COLLISIONS + 1))
+      read -r PREV_SHORT PREV_VER < "$OWNER_DIR/${BASENAME}"
+      if [[ "$PREV_VER" != *-* && "$VER" == *-* ]]; then
+        echo "    ~ aufgeloest: ${BASENAME} bleibt aus ${PREV_SHORT}@${PREV_VER} (final), ${SHORT}@${VER} uebersprungen"
+        RESOLVED=$((RESOLVED + 1))
+        continue
+      elif [[ "$PREV_VER" == *-* && "$VER" != *-* ]]; then
+        echo "    ~ aufgeloest: ${BASENAME} aus ${SHORT}@${VER} (final) ersetzt ${PREV_SHORT}@${PREV_VER}"
+        RESOLVED=$((RESOLVED + 1))
+      else
+        echo "    ! Kollision: ${BASENAME} wird von ${SHORT} ueberschrieben"
+        COLLISIONS=$((COLLISIONS + 1))
+      fi
     fi
 
     cp "$f" "$PACKAGE_DIR/${BASENAME}"
+    echo "${SHORT} ${VER}" > "$OWNER_DIR/${BASENAME}"
     PKG_RESOURCES=$((PKG_RESOURCES + 1))
   done
 
@@ -168,7 +189,8 @@ while IFS= read -r dep; do
 done <<< "$DEPS"
 
 echo ""
-echo "  Total: ${TOTAL_RESOURCES} resources, ${TOTAL_EXAMPLES} examples, ${COLLISIONS} Kollisionen"
+rm -rf "$OWNER_DIR"
+echo "  Total: ${TOTAL_RESOURCES} resources, ${TOTAL_EXAMPLES} examples, ${COLLISIONS} Kollisionen, ${RESOLVED} zugunsten der finalen Fassung aufgeloest"
 echo ""
 
 # --- Phase 3: Write package.json ---

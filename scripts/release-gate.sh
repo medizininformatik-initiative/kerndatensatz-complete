@@ -28,7 +28,7 @@ printf "\033[1mBOM Release-Gate — Version %s\033[0m\n" "$VERSION"
 # ── 1. Konsistenz über alle Quellen ───────────────────────────────────────────
 step "Konsistenz der Versionsangaben (6 Quellen)"
 if ./scripts/check-module-versions.py --offline > /tmp/gate-consistency.txt 2>&1; then
-  ok "package.json, sushi-config, HAPI, Blaze, Dockerfile und index.md stimmen überein"
+  ok "package.json, sushi-config, HAPI, Blaze, Dockerfile und version-2027.md stimmen überein"
 else
   fail "Quellen weichen voneinander ab:"
   grep -E "^FEHLER" /tmp/gate-consistency.txt | sed 's/^/      /'

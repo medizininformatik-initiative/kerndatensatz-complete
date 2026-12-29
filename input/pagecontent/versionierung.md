@@ -25,30 +25,30 @@ der alle publizierten Profilversionen seit 2019 strukturell vergleicht
 
 | Modul | gepinnte Version | Profil-Übergänge | identisch* | erweitert | breaking | Canonical-Abrisse |
 |-------|------------------|-----------------:|-----------:|----------:|---------:|------------------:|
-| base | `2027.0.0-ballot` | 7 | 3 | 3 | 1 | 0 |
-| bildgebung | `2027.0.0-ballot.1` | 11 | 6 | 1 | 3 | 0 |
+| base | `2027.0.0` | 7 | 2 | 3 | 2 | 0 |
+| bildgebung | `2027.0.0` | 11 | 0 | 7 | 3 | 0 |
 | biobank | `2027.0.0-ballot` | 11 | 0 | 10 | 1 | 0 |
 | consent | `2027.0.0-ballot` | 3 | 0 | 2 | 1 | 0 |
-| dokument | `2027.0.0-ballot.2` | 1 | 0 | 1 | 0 | 0 |
+| dokument | `2027.0.1` | 1 | 1 | 0 | 0 | 0 |
 | icu | `2027.0.0-ballot.3` | 76 | 4 | 68 | 3 | 0 |
-| kardiologie | `2027.0.0-ballot` | _neu_ | 0 | 0 | 0 | 0 |
-| laborbefund | `2027.0.0-ballot` | 3 | 0 | 1 | 2 | 0 |
-| lungenfunktion | `2027.0.0-ballot.1` | _neu_ | 0 | 0 | 0 | 0 |
-| medikation | `2027.0.0-ballot` | 5 | 3 | 2 | 0 | 0 |
-| meta | `2027.0.0-ballot` | 1 | 0 | 1 | 0 | 0 |
-| mikrobiologie | `2027.0.0-ballot2` | 7 | 0 | 0 | 7 | 6 |
-| molgen | `2027.0.0-ballot.1` | 16 | 4 | 11 | 0 | 0 |
+| kardiologie | `2027.0.0` | 19 | 0 | 12 | 6 | 0 |
+| laborbefund | `2027.0.1` | 3 | 3 | 0 | 0 | 0 |
+| lungenfunktion | `2027.0.0` | _neu_ | 0 | 0 | 0 | 0 |
+| medikation | `2027.0.0` | 5 | 1 | 1 | 1 | 0 |
+| meta | `2027.0.0` | 1 | 0 | 1 | 0 | 0 |
+| mikrobiologie | `2027.0.0` | 17 | 0 | 0 | 17 | 0 |
+| molgen | `2027.0.2` | 16 | 4 | 11 | 0 | 0 |
 | mtb | `2027.0.0-ballot.1` | 49 | 2 | 45 | 2 | 0 |
-| onkologie | `2027.0.0-ballot.1` | 73 | 15 | 42 | 12 | 0 |
-| patho | `2027.0.0-ballot` | 17 | 14 | 1 | 2 | 0 |
-| pros | `2027.0.0-ballot.1` | 23 | 22 | 1 | 0 | 0 |
+| onkologie | `2027.0.0` | 73 | 15 | 33 | 12 | 0 |
+| patho | `2027.0.0` | 17 | 1 | 13 | 2 | 0 |
+| pros | `2027.0.0` | 23 | 0 | 23 | 0 | 0 |
 | seltene | `2027.0.0-ballot` | 17 | 6 | 4 | 7 | 0 |
-| soziodemographie | `2027.0.0-ballot` | _neu_ | 0 | 0 | 0 | 0 |
-| studie | `2027.0.0-ballot` | 7 | 0 | 7 | 0 | 0 |
-| symptom | `2027.0.0-ballot` | _neu_ | 0 | 0 | 0 | 0 |
-| **Summe** | | **327** | **79** | **200** | **41** | **6** |
+| soziodemographie | `2027.0.0` | _neu_ | 0 | 0 | 0 | 0 |
+| studie | `2027.0.0` | 7 | 0 | 5 | 0 | 0 |
+| symptom | `2027.0.0` | _neu_ | 0 | 0 | 0 | 0 |
+| **Summe** | | **356** | **39** | **238** | **57** | **0** |
 
-<small>*identisch = strukturgleich oder nur Canonical-Metadaten geändert. Übergänge = Profile mit durchgehender Canonical von der letzten Vorversion zur gepinnten Version; Canonical-Abrisse (beendete URLs, meist Umbenennungen) erscheinen nicht als Übergang — siehe Abschnitt Canonical-Kontinuität. Stand: 2026-09-23 · generiert mit <code>scripts/version-transitions.py</code> aus dem <a href="https://medizininformatik-initiative.github.io/mii-kerndatensatz-versionhistory/">Version-History-Explorer</a>-Datensatz</small>
+<small>*identisch = strukturgleich oder nur Canonical-Metadaten geändert. Übergänge = Profile mit durchgehender Canonical von der letzten Vorversion zur gepinnten Version; Canonical-Abrisse (beendete URLs, meist Umbenennungen) erscheinen nicht als Übergang — siehe Abschnitt Canonical-Kontinuität. Stand: 2026-12-29 · generiert mit <code>scripts/version-transitions.py</code> aus dem <a href="https://medizininformatik-initiative.github.io/mii-kerndatensatz-versionhistory/">Version-History-Explorer</a>-Datensatz</small>
 <!-- VERSION-TRANSITIONS:END -->
 
 ### Canonical-Kontinuität

@@ -17,29 +17,29 @@ RUN mkdir -p /packages /work && cd /work && \
     PACKAGES=" \
       hl7.fhir.r4.core/4.0.1 \
       de.basisprofil.r4/1.6.0 \
-      de.medizininformatikinitiative.kerndatensatz.base/2027.0.0-ballot \
-      de.medizininformatikinitiative.kerndatensatz.meta/2027.0.0-ballot \
-      de.medizininformatikinitiative.kerndatensatz.medikation/2027.0.0-ballot \
-      de.medizininformatikinitiative.kerndatensatz.laborbefund/2027.0.0-ballot \
+      de.medizininformatikinitiative.kerndatensatz.base/2027.0.0 \
+      de.medizininformatikinitiative.kerndatensatz.meta/2027.0.0 \
+      de.medizininformatikinitiative.kerndatensatz.medikation/2027.0.0 \
+      de.medizininformatikinitiative.kerndatensatz.laborbefund/2027.0.1 \
       de.medizininformatikinitiative.kerndatensatz.biobank/2027.0.0-ballot \
       de.medizininformatikinitiative.kerndatensatz.icu/2027.0.0-ballot.3 \
-      de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2027.0.0-ballot2 \
-      de.medizininformatikinitiative.kerndatensatz.molgen/2027.0.0-ballot.1 \
-      de.medizininformatikinitiative.kerndatensatz.patho/2027.0.0-ballot \
-      de.medizininformatikinitiative.kerndatensatz.studie/2027.0.0-ballot \
-      de.medizininformatikinitiative.kerndatensatz.bildgebung/2027.0.0-ballot.1 \
-      de.medizininformatikinitiative.kerndatensatz.dokument/2027.0.0-ballot.2 \
-      de.medizininformatikinitiative.kerndatensatz.onkologie/2027.0.0-ballot.1 \
+      de.medizininformatikinitiative.kerndatensatz.mikrobiologie/2027.0.0 \
+      de.medizininformatikinitiative.kerndatensatz.molgen/2027.0.2 \
+      de.medizininformatikinitiative.kerndatensatz.patho/2027.0.0 \
+      de.medizininformatikinitiative.kerndatensatz.studie/2027.0.0 \
+      de.medizininformatikinitiative.kerndatensatz.bildgebung/2027.0.0 \
+      de.medizininformatikinitiative.kerndatensatz.dokument/2027.0.1 \
+      de.medizininformatikinitiative.kerndatensatz.onkologie/2027.0.0 \
       de.medizininformatikinitiative.kerndatensatz.seltene/2027.0.0-ballot \
       de.medizininformatikinitiative.kerndatensatz.mtb/2027.0.0-ballot.1 \
-      de.medizininformatikinitiative.kerndatensatz.pros/2027.0.0-ballot.1 \
-      de.medizininformatikinitiative.kerndatensatz.kardiologie/2027.0.0-ballot \
-      de.medizininformatikinitiative.kerndatensatz.lungenfunktion/2027.0.0-ballot.1 \
-      de.medizininformatikinitiative.kerndatensatz.symptom/2027.0.0-ballot \
-      de.medizininformatikinitiative.kerndatensatz.soziodemographie/2027.0.0-ballot \
+      de.medizininformatikinitiative.kerndatensatz.pros/2027.0.0 \
+      de.medizininformatikinitiative.kerndatensatz.kardiologie/2027.0.0 \
+      de.medizininformatikinitiative.kerndatensatz.lungenfunktion/2027.0.0 \
+      de.medizininformatikinitiative.kerndatensatz.symptom/2027.0.0 \
+      de.medizininformatikinitiative.kerndatensatz.soziodemographie/2027.0.0 \
       de.medizininformatikinitiative.kerndatensatz.consent/2027.0.0-ballot \
-      hl7.terminology.r4/7.3.0 \
-      hl7.fhir.uv.extensions.r4/5.3.0 \
+      hl7.terminology.r4/7.5.0 \
+      hl7.fhir.uv.extensions.r4/5.4.1 \
       hl7.fhir.uv.genomics-reporting/3.0.0 \
       hl7.fhir.eu.base/2.0.0 \
       hl7.fhir.eu.laboratory/2.0.0 \
@@ -78,7 +78,7 @@ RUN mkdir -p /packages /work && cd /work && \
 FROM hapiproject/hapi:v7.6.0
 
 LABEL org.opencontainers.image.title="MII KDS Validation Server (HAPI)"
-LABEL org.opencontainers.image.description="HAPI FHIR Server mit allen MII Kerndatensatz Paketen (BOM 2027.0.0-ballot.12)"
+LABEL org.opencontainers.image.description="HAPI FHIR Server mit allen MII Kerndatensatz Paketen (BOM 2027.0.0-rc.1)"
 LABEL org.opencontainers.image.source="https://github.com/medizininformatik-initiative/kerndatensatz-complete"
 
 # hapiproject/hapi laeuft als User 65532 (nonroot).

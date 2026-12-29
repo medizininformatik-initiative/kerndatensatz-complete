@@ -85,7 +85,10 @@ def main():
                     default=os.path.join(ROOT, "..", "mii-kerndatensatz-versionhistory"))
     a = ap.parse_args()
     jobs = [
-        ("rename-candidates-2027.csv", "mii-cm-kds-profile-canonicals-2026-2027",
+        # Der Version-Differ fuehrt nur noch EINE Liste ueber die gesamte Historie
+        # (rename-candidates.csv, frueher zusaetzlich -2027.csv). Fuer die Map
+        # 2026 -> 2027 zaehlen die Canonicals, die ab der 2026er Linie enden.
+        ("rename-candidates.csv", "mii-cm-kds-profile-canonicals-2026-2027",
          "MII KDS Profil-Canonicals 2026 auf 2027", "Profil-Canonicals (StructureDefinition.url)"),
         ("vs-rename-candidates-2027.csv", "mii-cm-kds-vs-canonicals-2026-2027",
          "MII KDS ValueSet-Canonicals 2026 auf 2027", "ValueSet-Canonicals"),
@@ -112,6 +115,9 @@ def main():
         else:
             path = os.path.join(a.history_repo, "data", src)
             rows = list(csv.DictReader(open(path, encoding="utf-8")))
+            if src == "rename-candidates.csv":
+                rows = [r for r in rows if r["old_version"][:4].isdigit()
+                        and int(r["old_version"][:4]) >= 2026]
         cm = build(rows, cm_id, title, what)
         out = os.path.join(ROOT, "input", "resources", f"ConceptMap-{cm_id}.json")
         json.dump(cm, open(out, "w", encoding="utf-8"), indent=2, ensure_ascii=False)

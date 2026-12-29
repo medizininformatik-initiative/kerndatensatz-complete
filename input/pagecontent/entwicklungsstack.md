@@ -76,9 +76,9 @@ Jedes der 21 Module lebt in einem eigenen Repository der
    `packages.fhir.org` liest das Package direkt aus dem Feed der
    IG-Publisher-Publikation.
 
-Welche Version je Modul gerade gilt, zeigt die [Gesamtübersicht](index.html#gesamtübersicht);
+Welche Version je Modul gerade gilt, zeigt die [Gesamtübersicht](version-2027.html#gesamtübersicht);
 wie weit die Module untereinander konsistent sind, der
-[Abhängigkeitsgraph](index.html#abhängigkeitsgraph).
+[Abhängigkeitsgraph](version-2027.html#abhängigkeitsgraph).
 
 ### 3. Verteilung: Registry und fhir-package-store
 
@@ -176,7 +176,7 @@ Jede Ebene des Stacks hat beide Ausgaben. Die Tabelle zeigt, wo was ankommt:
 | Modulübergreifende Vorgaben | [Meta-IG](https://medizininformatik-initiative.github.io/kerndatensatz-meta/), [Meta-Wiki](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki) | Package `…kerndatensatz.meta`: RuleSets, SearchParameter, Extensions |
 | Darstellung der Guides | [Template-Demo](https://medizininformatik-initiative.github.io/ig-template-mii-kds/), Styleguide | Template-Package `de.medizininformatikinitiative.template` |
 | Ein Modul | Modul-IG auf GitHub Pages (go-publish-Publikation) | Modul-Package auf `packages.fhir.org` (heute über Simplifier, demnächst aus dem Package-Feed der IG-Publikation) |
-| Der gesamte Kerndatensatz | dieser IG: [Gesamtübersicht](index.html#gesamtübersicht), Abhängigkeitsgraph, [Ballot](ballot.html) | `package.json` der BOM, Fat-Package, ImplementationGuide-Ressource |
+| Der gesamte Kerndatensatz | dieser IG: [Gesamtübersicht](version-2027.html#gesamtübersicht), Abhängigkeitsgraph, [Ballot](ballot.html) | `package.json` der BOM, Fat-Package, ImplementationGuide-Ressource |
 | Umstieg 2026 → 2027 | [Migration](migration.html), [Versionierung](versionierung.html) | ConceptMaps (`$translate`), Rename-CSVs der Version-History |
 | Suchanforderungen an Server | Meta-IG, [Artefakte](artifacts.html) | aggregiertes CapabilityStatement + SearchParameter |
 | Testdaten | [Testabdeckung](testabdeckung.html), Testdaten-IG | ndjson/Bundles in den Release-Assets |
