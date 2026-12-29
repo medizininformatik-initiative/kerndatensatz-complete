@@ -65,11 +65,32 @@ jobs:
           mkdir -p input-cache
           curl -L https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar -o input-cache/publisher.jar
 
+      # Base 2027.0.0 verlangt zwei Pakete, die es nur auf dem BfArM-ZTS gibt
+      # (https://terminologien.bfarm.de), in keiner oeffentlichen Registry. Sie
+      # werden in jedem Lauf direkt vom ZTS geholt und duerfen nicht
+      # weiterverteilt werden: deshalb vor dem Holen aus einem evtl.
+      # wiederhergestellten Cache entfernen und am Ende des Jobs loeschen, damit
+      # actions/cache sie nicht mitspeichert. Voraussetzung ist die Repo-Variable
+      # ZTS_ACCEPTED_DOWNLOAD_CONDITIONS (akzeptiert die BfArM-Downloadbedingungen);
+      # ohne sie bricht der Schritt mit einer klaren Meldung ab.
+      - name: ZTS-Pakete nie aus dem Cache nehmen
+        run: rm -rf ~/.fhir/packages/kbv.all.terminology.allergyintolerance#* ~/.fhir/packages/bfarm.terminologien.icdo3#*
+
+      - name: ZTS-Pakete direkt vom BfArM-ZTS holen
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c # main @ 2026-11-13
+        with:
+          accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+          packages: kbv.all.terminology.allergyintolerance#1.0.0,bfarm.terminologien.icdo3#2019.0.0
+
       - name: Run SUSHI
         run: sushi .
 
       - name: Run IG Publisher
         run: java -jar input-cache/publisher.jar -ig . -no-sushi
+
+      - name: ZTS-Pakete vor dem Cache-Speichern entfernen
+        if: always()
+        run: rm -rf ~/.fhir/packages/kbv.all.terminology.allergyintolerance#* ~/.fhir/packages/bfarm.terminologien.icdo3#*
 
       - name: Jekyll auf gh-pages abschalten
         run: touch output/.nojekyll
