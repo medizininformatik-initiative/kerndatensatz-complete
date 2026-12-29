@@ -16,6 +16,10 @@ concurrency:
   group: pages-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  PUBLISHER_VERSION: "3.0.11"
+  PUBLISHER_SHA256: "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b"
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -52,18 +56,18 @@ jobs:
           key: fhir-packages-${{ hashFiles('package.json') }}
           restore-keys: fhir-packages-
 
-      - name: Cache IG Publisher
-        id: cache-publisher
-        uses: actions/cache@v4
-        with:
-          path: input-cache/publisher.jar
-          key: ig-publisher-latest
-
+      # IG Publisher fest gepinnt und per Pruefsumme verifiziert, dieselbe Version
+      # wie in den Modul-Repos (mii-kds-module-template ci_build.yml). Vorher lag
+      # 2.3.4 unter einem festen Cache-Schluessel und wurde nie erneuert; 2.3.4
+      # schreibt die *.escaped.json als Latin-1, woran Jekyll seit den
+      # .ai.html-Seiten des Templates (Basis 1.1.1) scheitert.
       - name: Download IG Publisher
-        if: steps.cache-publisher.outputs.cache-hit != 'true'
         run: |
           mkdir -p input-cache
-          curl -L https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar -o input-cache/publisher.jar
+          curl --fail --location --silent --show-error \
+            "https://github.com/HL7/fhir-ig-publisher/releases/download/${PUBLISHER_VERSION}/publisher.jar" \
+            --output input-cache/publisher.jar
+          echo "${PUBLISHER_SHA256}  input-cache/publisher.jar" | sha256sum --check
 
       # Base 2027.0.0 verlangt zwei Pakete, die es nur auf dem BfArM-ZTS gibt
       # (https://terminologien.bfarm.de), in keiner oeffentlichen Registry. Sie
@@ -85,8 +89,14 @@ jobs:
       - name: Run SUSHI
         run: sushi .
 
+      # IG Publisher 3.0.5+ bricht bei einem Template mit Skripten ab, das nicht
+      # als vertrauenswuerdig eingetragen ist; eingetragen wird genau das
+      # MII-Template aus ig.ini, nie "all".
       - name: Run IG Publisher
-        run: java -jar input-cache/publisher.jar -ig . -no-sushi
+        run: |
+          echo '{"trustedTemplates": ["https://github.com/medizininformatik-initiative/ig-template-mii-kds"]}' > "${RUNNER_TEMP}/fhir-settings.json"
+          java -jar input-cache/publisher.jar -ig . -no-sushi -fhir-settings "${RUNNER_TEMP}/fhir-settings.json"
+          test -s output/index.html
 
       - name: ZTS-Pakete vor dem Cache-Speichern entfernen
         if: always()
