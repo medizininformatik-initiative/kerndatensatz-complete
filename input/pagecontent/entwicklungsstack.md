@@ -134,8 +134,10 @@ Abhängigkeitsgraph, der [Ballot-Ticketstand](ballot.html), die
 Ressourcen, die es nur auf dieser Ebene geben kann: die
 **ConceptMaps** für die Canonical-Migration 2026→2027 (Profile, ValueSets,
 ICU↔ISiK-Governance), per `$translate` auf jedem Terminologie-Server abfragbar, und
-ein aggregiertes **CapabilityStatement**, das die CapabilityStatements der Module mit
-den SearchParametern aus Meta zu einer Anforderung an einen KDS-Server zusammenführt.
+ein aggregiertes **CapabilityStatement**, das die CapabilityStatements der Module zu
+einer Anforderung an einen KDS-Server zusammenführt. Es entsteht bei jedem Bau des
+Pakets neu; die Erwartungen SHALL, SHOULD und MAY stammen aus den Modulen, bei
+Unterschieden gilt die strengste.
 Die Konfiguration des [Validation-Servers](https://github.com/medizininformatik-initiative/kerndatensatz-complete/tree/main/validation-server)
 (HAPI und Blaze) trägt dieselbe Paketliste.
 

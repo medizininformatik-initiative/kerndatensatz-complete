@@ -76,6 +76,10 @@ if ./scripts/build-bom-package.sh > /tmp/gate-build.txt 2>&1; then
   else
     ok "$RES Ressourcen, keine Kollisionen"
   fi
+  CPS=$(grep -oE "Bericht: [0-9]+ Fehler, [0-9]+ Widersprüche" /tmp/gate-build.txt || true)
+  if [[ -n "$CPS" && "$CPS" != "Bericht: 0 Fehler, 0 Widersprüche" ]]; then
+    warn "CapabilityStatement – ${CPS#Bericht: } in den Modul-Statements (status/capability-statement.md)"
+  fi
 else
   fail "Build fehlgeschlagen — siehe /tmp/gate-build.txt"
 fi

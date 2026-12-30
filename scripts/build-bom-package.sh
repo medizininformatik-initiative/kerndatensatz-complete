@@ -90,7 +90,8 @@ if [[ "$SKIP_DOWNLOAD" == "false" ]]; then
     tar -xzf "$TMPDIR/pkg.tgz" -C "$CACHE_DIR"
     rm -f "$TMPDIR/pkg.tgz"
     echo "OK"
-  done <<< "$DEPS"
+  done <<< "$DEPS
+hl7.fhir.r4.core@$(node -p "require('${PROJECT_DIR}/package.json').dependencies['hl7.fhir.r4.core']")"
   echo ""
 else
   echo "▸ Phase 1: Skipped (--skip-download)"
@@ -191,6 +192,17 @@ done <<< "$DEPS"
 echo ""
 rm -rf "$OWNER_DIR"
 echo "  Total: ${TOTAL_RESOURCES} resources, ${TOTAL_EXAMPLES} examples, ${COLLISIONS} Kollisionen, ${RESOLVED} zugunsten der finalen Fassung aufgeloest"
+echo ""
+
+# --- Phase 2b: Aggregiertes CapabilityStatement ---
+# Wird bei jedem Bau aus den Modul-Statements neu erzeugt und ins Paket gelegt,
+# damit es nicht hinter den Pins zurueckbleibt. Der Bericht (status/) nennt,
+# was wegen fehlender Definition oder Widerspruch nicht uebernommen wurde.
+echo "▸ Phase 2b: Aggregiertes CapabilityStatement..."
+CPS_FILE="CapabilityStatement-mii-cps-kerndatensatz-complete.json"
+(cd "$PROJECT_DIR" && node scripts/generate-capability-statement.mjs | sed 's/^/  /')
+cp "$PROJECT_DIR/input/resources/${CPS_FILE}" "$PACKAGE_DIR/${CPS_FILE}"
+TOTAL_RESOURCES=$((TOTAL_RESOURCES + 1))
 echo ""
 
 # --- Phase 3: Write package.json ---
