@@ -16,7 +16,7 @@
   "title" : "MII KDS ValueSet-Canonicals 2026 auf 2027",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-29T12:57:34+00:00",
+  "date" : "2026-12-30T12:09:21+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
