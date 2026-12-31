@@ -3,15 +3,15 @@
 ## Pages
 
 * [](de/index.md)
-* [Entwicklungsstack](de/entwicklungsstack.md)
+* [](de/validate.md)
+* [Ballotierung 2027.0.0](de/ballot.md)
 * [Migration von v2026](de/migration.md)
+* [Version 2026](de/version-2026.md)
 * [Version 2027](de/version-2027.md)
 * [Versionierung](de/versionierung.md)
-* [](de/validate.md)
-* [Version 2026](de/version-2026.md)
-* [Testabdeckung](de/testabdeckung.md)
 * [Artefaktübersicht](de/artifacts.md)
-* [Ballotierung 2027.0.0](de/ballot.md)
+* [Testabdeckung](de/testabdeckung.md)
+* [Entwicklungsstack](de/entwicklungsstack.md)
 
 ## Resources
 

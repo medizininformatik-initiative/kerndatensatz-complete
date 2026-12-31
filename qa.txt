@@ -3,7 +3,7 @@ MIIKerndatensatzComplete : Validation Results
 
 err = 23, warn = 522, info = 11, broken links = 1
 IG Publisher Version: 3.0.11 Out of date - current version is 3.0.12
-Generated Wed Dec 30 12:11:31 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.complete#2027.0.0-rc.1 (canonical = https://www.medizininformatik-initiative.de/fhir/core/complete)
+Generated Thu Dec 31 12:42:22 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.complete#2027.0.0-rc.1 (canonical = https://www.medizininformatik-initiative.de/fhir/core/complete)
  Build Errors : 4 / 13 / 0
  /home/runner/work/kerndatensatz-complete/kerndatensatz-complete/fsh-generated/resources/ImplementationGuide-de.medizininformatikinitiative.kerndatensatz.complete : 1 / 12 / 3
  /home/runner/work/kerndatensatz-complete/kerndatensatz-complete/input/resources/CapabilityStatement-mii-cps-kerndatensatz-complete : 19 / 482 / 4
@@ -17,7 +17,7 @@ WARNING: ImplementationGuide: The IG's repository has 21 scripts or programs in 
 ERROR: ImplementationGuide: The IG's repository has 4 scripts or programs in its root folder (/home/runner/work/kerndatensatz-complete/kerndatensatz-complete): _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG. If you accept these as they are, you can say so now by running the IG Publisher with '-allow-committed-scripts' (recorded in /home/runner/work/_temp/fhir-settings.json, for this IG), and local builds will go on then (but not the ci-build). The IG Publisher doesn't check what they do: accepting them is your decision
 ERROR: ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.complete: This IG is for FHIR version 4.0.1, while the package 'hl7.fhir.uv.subscriptions-backport.r4#1.1.0' is for FHIR version 4.0.0
 WARNING: ImplementationGuide.dependency[28].url: The canonical URL for an Implementation Guide must point directly to the implementation guide resource, not to the Implementation Guide as a whole
-WARNING: /home/runner/work/kerndatensatz-complete/kerndatensatz-complete/output/de/ballot.html: Illegal HTML: illegal html element: small (Stand: 2026-12-30 12:08 UTC · Zählung über Projekt HDB · automatisch aktualisiert)
+WARNING: /home/runner/work/kerndatensatz-complete/kerndatensatz-complete/output/de/ballot.html: Illegal HTML: illegal html element: small (Stand: 2026-12-31 12:37 UTC · Zählung über Projekt HDB · automatisch aktualisiert)
 WARNING: /home/runner/work/kerndatensatz-complete/kerndatensatz-complete/output/de/entwicklungsstack.html: Illegal HTML: illegal html element: small (Generiert aus dev-stack.dot via Graphviz. Grün = stabile
 Grundlage bzw. Soll-Weg (Registry), gelb = Ballot-Linie 2027, grau = Interimslösung. Graue
 gestrichelte Kanten = Interims-Pfade über den Package-Store, rote Kanten = Rückfluss
